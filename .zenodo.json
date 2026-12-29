@@ -26,7 +26,12 @@
   "language": "eng",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/johnzfitch/lean-proofs",
+      "identifier": "https://github.com/johnzfitch/triple-coincidence/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25740527",
       "relation": "isSupplementedBy",
       "resource_type": "software"
     }
