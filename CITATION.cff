@@ -10,6 +10,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-7953-1531"
 version: 1.0.0
 date-released: 2026-12-28
+doi: 10.5281/zenodo.25740971
 repository-code: "https://github.com/johnzfitch/triple-coincidence"
 license:
   - CC-BY-4.0
@@ -24,6 +25,7 @@ keywords:
   - "Cayley plane"
 preferred-citation:
   type: article
+  doi: 10.5281/zenodo.25740971
   title: "The triple coincidence at c = 26: Bosonic critical dimension, traceless Albert algebra, and exceptional magic supergravity"
   authors:
     - family-names: Fitch
